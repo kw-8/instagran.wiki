@@ -16,8 +16,16 @@
 |`column name`|`data type`|`details`|
 |-|-|-|
 |id|integer|not null, primary key|
-|pictures||not null, indexed, unique|
 |description|text||
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+## pictures
+|`column name`|`data type`|`details`|
+|-|-|-|
+|id|integer|not null, primary key|
+|post_id|integer|not null, indexed, unique|
+|picture|||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
