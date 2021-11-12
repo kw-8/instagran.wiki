@@ -7,18 +7,23 @@
 |username|string|not null, indexed, unique|
 |password_digest|string|not null|
 |session_token|string|not null, indexed, unique|
-|profile_picture|||
-|header_picture|||
+|profile_picture_id|integer|foreign key|
+|header_picture_id|integer|foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* index on username, `unique: true`
+* index on session_token, `unique: true`
+* profile_picture_id and header_picture_id reference `pictures`
 
 ## posts
 |`column name`|`data type`|`details`|
 |-|-|-|
 |id|integer|not null, primary key|
+|poster_id|integer|not null, foreign key|
 |description|text||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* poster_id references `users`
 
 ## pictures
 |`column name`|`data type`|`details`|
@@ -28,6 +33,7 @@
 |picture|||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* post_id references `posts`
 
 ## likes
 |`column name`|`data type`|`details`|
@@ -37,6 +43,8 @@
 |post_id|integer|not null, foreign key|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* liker_id references `users`
+* post_id references `posts`
 
 ## comments
 |`column name`|`data type`|`details`|
@@ -46,6 +54,7 @@
 |body|text|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
+* commenter_id references `users`
 
 ***
 
