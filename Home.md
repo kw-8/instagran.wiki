@@ -1,5 +1,5 @@
 Welcome to the instagran wiki!
-# Instagram Design Documents
+# Instagran Design Documents
 [Instagran Live]()
 * [MVP list]()
 * [Schema]()
