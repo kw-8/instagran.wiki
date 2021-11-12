@@ -1,4 +1,4 @@
-Welcome to the instagran wiki!
+Welcome to the Instagran wiki!
 # Instagran Design Documents
 [Instagran Live]()
 * [MVP list]()
