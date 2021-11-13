@@ -7,8 +7,8 @@
 |username|string|not null, indexed, unique|
 |password_digest|string|not null|
 |session_token|string|not null, indexed, unique|
-|profile_picture_id|integer|foreign key|
-|header_picture_id|integer|foreign key|
+|profile_picture_url|text||
+|header_picture_url|text||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * index on username, `unique: true`
