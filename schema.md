@@ -30,10 +30,11 @@
 |-|-|-|
 |id|integer|not null, primary key|
 |post_id|integer|not null, indexed, unique|
-|picture_url|string|not null|
+|picture_url|text|not null, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * post_id references `posts`
+* picture_url references aws link
 
 ## likes
 |`column name`|`data type`|`details`|
