@@ -13,7 +13,7 @@
 |`updated_at`|datetime|not null|
 * index on username, `unique: true`
 
-## posts
+## `posts`
 |column name|data type|details|
 |-|-|-|
 |`id`|integer|not null, primary key|
@@ -23,7 +23,7 @@
 |`updated_at`|datetime|not null|
 * poster_id references `users`
 
-## pictures
+## `pictures`
 |column name|data type|details|
 |-|-|-|
 |`id`|integer|not null, primary key|
@@ -34,7 +34,7 @@
 * post_id references `posts`
 * picture_url references aws link
 
-## likes
+## `likes`
 |column name|data type|details|
 |-|-|-|
 |`id`|integer|not null, primary key|
@@ -45,7 +45,7 @@
 * liker_id references `users`
 * post_id references `posts`
 
-## comments
+## `comments`
 |column name|data type|details|
 |-|-|-|
 |`id`|integer|not null, primary key|
