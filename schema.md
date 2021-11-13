@@ -12,8 +12,6 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * index on username, `unique: true`
-* index on session_token, `unique: true`
-* profile_picture_id and header_picture_id reference `pictures`
 
 ## posts
 |`column name`|`data type`|`details`|
