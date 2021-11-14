@@ -17,7 +17,7 @@
 |column name|data type|details|
 |-|-|-|
 |`id`|integer|not null, primary key|
-|`poster_id`|integer|not null, foreign key, indexed|
+|`poster_id`|integer|not null, foreign key|
 |`description`|text||
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
@@ -27,7 +27,7 @@
 |column name|data type|details|
 |-|-|-|
 |`id`|integer|not null, primary key|
-|`post_id`|integer|not null|
+|`post_id`|integer|not null, foreign key|
 |`picture_url`|text|not null, unique|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
@@ -38,8 +38,8 @@
 |column name|data type|details|
 |-|-|-|
 |`id`|integer|not null, primary key|
-|`liker_id`|integer|not null, foreign key, indexed|
-|`post_id`|integer|not null, foreign key, indexed|
+|`liker_id`|integer|not null, foreign key|
+|`post_id`|integer|not null, foreign key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * liker_id references `users`
