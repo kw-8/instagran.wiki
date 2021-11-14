@@ -12,6 +12,7 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * index on username, `unique: true`
+* a user has many posts
 
 ## `posts`
 |column name|data type|details|
@@ -22,6 +23,7 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * poster_id references `users`
+* a post has many pictures
 
 ## `pictures`
 |column name|data type|details|
@@ -32,7 +34,7 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * post_id references `posts`; it's not unique because a post may have more than one picture
-* picture_url references aws link
+* a picture has an aws `picture_url`
 
 ## `likes`
 |column name|data type|details|
