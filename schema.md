@@ -18,7 +18,7 @@
 |column name|data type|details|
 |-|-|-|
 |`id`|integer|not null, primary key|
-|`poster_id`|integer|not null, foreign key|
+|`poster_id`|integer|not null, foreign key, indexed|
 |`description`|text||
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
@@ -30,7 +30,7 @@
 |-|-|-|
 |`id`|integer|not null, primary key|
 |`post_id`|integer|not null, foreign key|
-|`picture_url`|text|not null, unique|
+|`picture_url`|text|not null, indexed, unique|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 * post_id references `posts`; it's not unique because a post may have more than one picture
@@ -46,7 +46,7 @@
 |`updated_at`|datetime|not null|
 * liker_id references `users`
 * post_id references `posts`
-* indexed on `[:chirp_id, :user_id], unique: true`
+* indexed on `[:post_id, :user_id], unique: true`
 
 ## `comments`
 |column name|data type|details|
