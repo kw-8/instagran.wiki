@@ -13,8 +13,8 @@
     * ProfileComponent
     * PostIndex
         * PostIndexItem
-* /posts/new
-    * PostForm
+* /create
+    * PostCreate
 * /posts/:postId
     * PostShow
 * /posts/:postId/edit
