@@ -22,7 +22,7 @@
 
 ### `comments`
 * `POST /api/posts/:id/comments` - creates a comment
-* `DELETE /api/posts/:id/comments/:id` - remove a comment
+* `DELETE /api/posts/:id/comments/:comment_id` - remove a comment
 
 ### `pictures`
 * `POST /api/pictures` - creates a picture
