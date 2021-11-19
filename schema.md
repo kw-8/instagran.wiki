@@ -46,7 +46,7 @@
 |`updated_at`|datetime|not null|
 * liker_id references `users`
 * post_id references `posts`
-* indexed on `[:post_id, :user_id], unique: true`
+* indexed on `[:post_id, :liker_id], unique: true`
 
 ## `comments`
 |column name|data type|details|
