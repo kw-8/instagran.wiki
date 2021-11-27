@@ -80,7 +80,10 @@
         post: ["Must be signed in to comment"]
     },
     session:{
-        currentUserId: 16
+        currentUser: {
+            id: 1,
+            username: 'walnut_creme'
+        }
     },
 }
 ```
