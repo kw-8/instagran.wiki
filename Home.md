@@ -1,6 +1,6 @@
 Welcome to the Instagran wiki! Instagran is an Instagram clone that intended for grandparents.
 # Instagran Design Documents
-[Instagran Live]()
+[Instagran Live](https://insta-gran.herokuapp.com/)
 * [MVP list](https://github.com/kw-8/instagran/wiki/MVP-List)
 * [Schema](https://github.com/kw-8/instagran/wiki/schema)
 * [Sample State](https://github.com/kw-8/instagran/wiki/sample-state)
